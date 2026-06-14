@@ -31,7 +31,7 @@ A deep learning model that detects tomato leaf diseases using CNN and MobileNetV
 
 ## Results Screenshots
 
-![Early Blight Detection](early_result.png)
-![Late Blight Detection](late_result.png)
-![Healthy Detection](healthy_result.png)
-![Confusion Matrix](confusion_matrix.png)
+![Early Blight Detection](early.png)
+![Late Blight Detection](late.png)
+![Healthy Detection](healthy.png)
+![Confusion Matrix](confusionmatrix.png)
